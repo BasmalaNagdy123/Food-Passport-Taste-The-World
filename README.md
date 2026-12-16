@@ -119,7 +119,7 @@ food-passport/
 │   ├── feedbackData.js    Feedback data used by the seed
 │   ├── seed.js            Fills the database
 │   ├── package.json
-│   ├── .env 
+│   ├── .env.example
 │   ├── models/            Dish, Feedback, Stamp, User, Passport
 │   ├── middleware/        auth.js
 │   └── utils/             validation and helper functions
