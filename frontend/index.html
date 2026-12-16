@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passport - Taste The World</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display+SC&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sections.css">
+
+    <script src="script.js" defer></script>
+    <script src="sections.js" defer></script>
+    <script src="accounts.js" defer></script>
+</head>
+
+<body>
+
+    <main>
+
+        <section class="hero-section">
+
+            <header class="site-header">
+
+                <a href="#" class="logo">
+                    PASSPORT<span>.</span>
+                </a>
+
+                <nav class="navigation">
+                    <a href="#home">Home</a>
+                    <a href="explore.html">Cuisines</a>
+                    <a href="challenges.html">Challenges</a>
+                    <a href="passport.html">My Passport</a>
+                    <a href="#about">About Us</a>
+                </nav>
+
+                <div class="header-actions">
+
+                    <button class="theme-toggle"
+                            id="theme-toggle"
+                            type="button"
+                            aria-label="Switch to dark mode">
+                        <span id="theme-icon" aria-hidden="true">☾</span>
+                    </button>
+
+                    <a href="login.html" class="ex-login landing-login">Login</a>
+                    <a href="explore.html" class="header-cta">
+                        Explore Now
+                    </a>
+
+                </div>
+
+            </header>
+
+            <div class="header-divider"></div>
+
+            <div class="hero-content" id="home">
+
+                <h1>
+                    Taste The World,<br>
+                    One Bite at a Time.
+                </h1>
+
+                <p>
+                    Discover flavors, explore cultures, and collect stamps
+                    as you travel through the world's cuisines.
+                </p>
+
+            </div>
+
+            <a href="#cuisines"
+               class="scroll-indicator"
+               aria-label="Scroll down">
+
+                <svg viewBox="0 0 23 23"
+                     width="23"
+                     height="23"
+                     fill="none"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <path d="M5 8L11.5 14.5L18 8"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                </svg>
+
+            </a>
+
+        </section>
+
+        <!--  ABOUT SECTION -->
+<section class="about-section">
+
+    <div class="about-intro" id="about">
+
+        <div class="experience-badge">
+
+            <span class="badge-number">4</span>
+
+            <span class="badge-label">
+                Cuisines to Explore
+            </span>
+
+        </div>
+
+        <div class="about-heading">
+
+            <span class="section-eyebrow">
+                ABOUT US
+            </span>
+
+            <h2> We Are </h2>
+
+            <p class="heading-subtitle"> A World of Flavors. A Journey Without Borders. </p>
+
+        </div>
+
+        <div class="about-description">
+
+            <p>
+                At Passport, we believe food is more than something
+                we taste — it's a gateway to discovering the world.
+                Every cuisine carries a story, every recipe reflects
+                a culture, and every flavor brings us closer to a
+                new destination.
+
+                Explore iconic dishes, uncover culinary traditions,
+                collect exclusive food stamps, and take on exciting
+                challenges. Your journey around the world begins
+                with a single bite.
+            </p>
+        </div>
+
+    </div>
+              <!--JOURNEY INTRO -->
+    <div class="journey-intro">
+    Stamp your passport with flavors from around the globe —
+    choose your first destination.
+    </div>
+
+    <div class="cuisine-grid" id="cuisines" aria-busy="true">
+        <p class="dish-load-status" role="status">Loading dishes…</p>
+    </div>
+
+</section>
+<!--  END OF ABOUT SECTION  -->
+
+<!-- SERVICES SECTION -->
+<section class="services-section" id="challenges">
+    <div class="services-grid">
+
+        <div class="services-heading">
+            <span class="services-eyebrow">Our Services</span>
+            <h2 class="services-title">
+                Experience Comfort,<br>
+                Convenience, And Care
+            </h2>
+        </div>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/stamp.svg" alt=""></div>
+            <h3>Food Stamps</h3>
+            <p>Every order you place earns a stamp in your food passport, one flavor and one country at a time.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/trophy.svg" alt=""></div>
+            <h3>Achievements</h3>
+            <p>Try new cuisines to unlock exclusive achievements and show off your culinary adventures.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/target.svg" alt=""></div>
+            <h3>Cuisine Challenges</h3>
+            <p>Take on weekly tasting challenges and explore dishes you would never have tried before.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/journal.svg" alt=""></div>
+            <h3>Taste Journal</h3>
+            <p>Keep a personal diary of every dish you try, with notes, ratings and favorite memories.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/globe.svg" alt=""></div>
+            <h3>Culture Guide</h3>
+            <p>Learn the story behind each dish, its origin, traditions and the best way to enjoy it.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/chefhat.svg" alt=""></div>
+            <h3>Recipe Cards</h3>
+            <p>Get simple recipe cards for every cuisine and bring the taste of the world to your kitchen.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/calendar.svg" alt=""></div>
+            <h3>Daily Quests</h3>
+            <p>Complete small daily quests to earn bonus stamps and keep your passport journey going.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/medal.svg" alt=""></div>
+            <h3>Passport Levels</h3>
+            <p>Collect stamps to level up from Beginner Traveler to Master Foodie with every new taste.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/mappin.svg" alt=""></div>
+            <h3>Food Map</h3>
+            <p>See every country you have tasted on your own world map and plan your next destination.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/gift.svg" alt=""></div>
+            <h3>Rewards</h3>
+            <p>Turn your collected stamps into special rewards, discounts and surprise treats.</p>
+        </article>
+
+        <article class="service-item">
+            <div class="service-icon"><img src="icons/community.svg" alt=""></div>
+            <h3>Community</h3>
+            <p>Share your passport with friends, compare stamps and discover what others are tasting.</p>
+        </article>
+
+    </div>
+</section>
+<!-- END OF SERVICES SECTION -->
+
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+    <div class="faq-wrapper">
+
+        <img src="images/World-Flavor-Journey.jpeg" alt="Friends sharing dishes from around the world" width="471" height="438">
+
+        <div class="faq-content">
+            <span class="services-eyebrow">Why Choose Us</span>
+            <h2 class="faq-title">Unmatched Flavor, Trust, And Adventure</h2>
+
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>How do I earn a stamp?</span>
+                        <span class="faq-arrow" aria-hidden="true">
+                            <svg width="15" height="10" viewBox="0 0 15 10" fill="none">
+                                <path d="M1 1.5L7.5 8L14 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Every order you place adds a stamp from that country to your food passport.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>How do achievements unlock?</span>
+                        <span class="faq-arrow" aria-hidden="true">
+                            <svg width="15" height="10" viewBox="0 0 15 10" fill="none">
+                                <path d="M1 1.5L7.5 8L14 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Trying new cuisines and finishing challenges unlocks new achievements automatically.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Can I try cuisines from any country?</span>
+                        <span class="faq-arrow" aria-hidden="true">
+                            <svg width="15" height="10" viewBox="0 0 15 10" fill="none">
+                                <path d="M1 1.5L7.5 8L14 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. We start with Asian, Italian, Mexican and Egyptian cuisines, and more are coming soon.</p>
+                    </div>
+                </div>
+
+                    <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>How can I start my passport?</span>
+                        <span class="faq-arrow" aria-hidden="true">
+                            <svg width="15" height="10" viewBox="0 0 15 10" fill="none">
+                                <path d="M1 1.5L7.5 8L14 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Starting is easy. Pick a cuisine, place your first order, and your passport gets its very first stamp right away.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- END OF FAQ SECTION -->
+
+
+<!-- TESTIMONIALS SECTION -->
+<section class="tm-section" id="testimonials">
+    <div class="tm-wrap">
+        <div class="tm-head">
+            <div>
+                <span class="services-eyebrow">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="tm-arrows">
+                <button class="tm-arrow" id="tm-prev" type="button" aria-label="Previous reviews">←</button>
+                <button class="tm-arrow" id="tm-next" type="button" aria-label="Next reviews">→</button>
+            </div>
+        </div>
+        <div class="tm-viewport"><div class="tm-track" id="tm-track"></div></div>
+        <div class="tm-dots" id="tm-dots"></div>
+    </div>
+</section>
+<!-- END OF TESTIMONIALS SECTION -->
+
+<!-- OFFERINGS SECTION -->
+<section class="offerings-section" id="offerings">
+    <div class="offer-head">
+        <span class="services-eyebrow">Destinations</span>
+        <h2 class="section-title">Explore Our Extensive Culinary Offerings</h2>
+        <p>Explore a range of cuisines crafted to take you around the world, from street food favorites to timeless family recipes. Every destination adds a new stamp to your passport.</p>
+    </div>
+    <div class="dest-stage" id="dest-stage">
+        <div class="dest-line"><span class="dest-marker" id="dest-marker"></span></div>
+        <h3 class="dest-name" id="dest-name"></h3>
+        <p class="dest-find">Find<br>Your Destination</p>
+    </div>
+</section>
+<!-- END OF OFFERINGS SECTION -->
+
+<!-- CTA BANNER -->
+<section class="cta-section">
+    <div class="cta">
+        <p>Discover your ideal dish effortlessly—browse our curated cuisines and enjoy flavors from around the world.</p>
+        <a href="explore.html">Start Exploring And Earn Your First Stamp</a>
+    </div>
+</section>
+<!-- END OF CTA BANNER -->
+
+    </main>
+
+    <footer class="site-footer">
+    <div class="ft-main">
+        <a class="ft-logo" href="index.html">PASSPORT<span>.</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+        </ul>
+        <ul>
+            <li><a href="passport.html">My Passport</a></li>
+            <li><a href="challenges.html">Challenges</a></li>
+            <li><a href="#">Privacy policy</a></li>
+        </ul>
+        <ul>
+            <li class="ft-h">Contact Info</li>
+            <li class="ft-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C9 22 2 15 2 5c0-1 1-2 2-2Z"/></svg>+20 100 555 0123</li>
+            <li class="ft-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Alexandria, Egypt</li>
+        </ul>
+        <ul>
+            <li>hello@passport-food.com</li>
+            <li>support@passport-food.com</li>
+            <li>team@passport-food.com</li>
+        </ul>
+    </div>
+    <div class="ft-bar">
+        <div class="ft-bar-in">
+            <p>© 2026 Passport – Taste The World. All Rights Reserved.</p>
+            <div class="ft-social">
+                <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="5" r="2"/><path d="M3 9h4v12H3zM10 9h4v2c1-2 3-2 4-2 3 0 4 2 4 5v7h-4v-7c0-3-4-3-4 0v7h-4z"/></svg></a>
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 22v-9h3l1-4h-4V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v9z"/></svg></a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

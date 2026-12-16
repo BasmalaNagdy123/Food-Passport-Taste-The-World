@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Dishes | Passport</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sections.css">
+    <link rel="stylesheet" href="explore.css">
+    <link rel="stylesheet" href="manage.css">
+
+    <script src="script.js" defer></script>
+    <script src="accounts.js" defer></script>
+    <script src="manage.js" defer></script>
+</head>
+
+<body class="light-theme">
+
+    <!-- Header -->
+    <header class="ex-header">
+        <a href="index.html" class="ex-logo">PASSPORT</a>
+
+        <nav class="ex-nav">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Cuisines</a>
+            <a href="challenges.html">Challenges</a>
+            <a href="passport.html">My Passport</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="index.html">About Us</a>
+        </nav>
+
+        <div class="ex-actions">
+            <button id="theme-toggle" type="button" aria-label="Toggle theme">
+                <span id="theme-icon">☾</span>
+            </button>
+            <a href="login.html" class="ex-login">Login</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="manage-page">
+
+        <section class="manage-hero">
+            <p class="manage-subtitle">PASSPORT ADMINISTRATION</p>
+            <h1>Manage Dishes</h1>
+            <p>
+                Add, edit, and manage the dishes discovered around the world.
+            </p>
+        </section>
+
+        <!-- Add / Edit Form -->
+        <section class="manage-form-section">
+
+            <div class="manage-section-heading">
+                <h2 id="form-title">Add New Dish</h2>
+                <p>Fill in the dish information below.</p>
+            </div>
+
+            <form id="dish-form">
+
+                <div class="manage-form-grid">
+
+                    <div class="manage-field">
+                        <label for="dish-name">Dish Name *</label>
+                        <input type="text" id="dish-name" name="name"
+                            placeholder="e.g. Pizza Margherita" required>
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-cuisine">Cuisine *</label>
+                        <input type="text" id="dish-cuisine" name="cuisine"
+                            placeholder="e.g. Italian" required>
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-country">Country *</label>
+                        <input type="text" id="dish-country" name="country"
+                            placeholder="e.g. Italy" required>
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-category">Category</label>
+                        <input type="text" id="dish-category" name="category"
+                            placeholder="e.g. Main Course">
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-image">Image URL</label>
+                        <input type="url" id="dish-image" name="image"
+                            placeholder="https://example.com/image.jpg">
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-prep-time">Preparation Time (minutes)</label>
+                        <input type="number" id="dish-prep-time" name="prepTime"
+                            min="1" max="1440" placeholder="e.g. 30">
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-spice">Spice Level</label>
+                        <select id="dish-spice" name="spiceLevel">
+                            <option value="">Select spice level</option>
+                            <option value="Mild">Mild</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hot">Hot</option>
+                        </select>
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-difficulty">Difficulty</label>
+                        <select id="dish-difficulty" name="difficulty">
+                            <option value="">Select difficulty</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="manage-field">
+                        <label for="dish-rating">Rating (0–5)</label>
+                        <input type="number" id="dish-rating" name="rating"
+                            min="0" max="5" step="0.1" placeholder="e.g. 4.5">
+                    </div>
+
+                    <div class="manage-field manage-checkbox">
+                        <input type="checkbox" id="dish-vegetarian" name="vegetarian">
+                        <label for="dish-vegetarian">Vegetarian dish</label>
+                    </div>
+
+                    <div class="manage-field manage-full-width">
+                        <label for="dish-description">Description *</label>
+                        <textarea id="dish-description" name="description"
+                            rows="4" placeholder="Describe the dish..." required></textarea>
+                    </div>
+
+                    <div class="manage-field manage-full-width">
+                        <label for="dish-ingredients">Ingredients</label>
+                        <textarea id="dish-ingredients" name="ingredients"
+                            rows="3" placeholder="Enter ingredients separated by commas"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="manage-form-actions">
+                    <button type="submit" id="save-dish-btn">
+                        Add Dish
+                    </button>
+
+                    <button type="button" id="cancel-edit-btn" hidden>
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Messages -->
+        <div id="manage-message" class="manage-message" hidden></div>
+
+        <!-- Dishes List -->
+        <section class="manage-list-section">
+
+            <div class="manage-section-heading">
+                <h2>All Dishes</h2>
+                <p>View and manage the dishes in your collection.</p>
+            </div>
+
+            <div id="manage-loading" class="manage-state" hidden>
+                Loading dishes...
+            </div>
+
+            <div id="manage-empty" class="manage-state" hidden>
+                No dishes found. Add your first dish!
+            </div>
+
+            <div id="manage-error" class="manage-state manage-error" hidden>
+                Could not load dishes. Please try again.
+                <button type="button" id="retry-load-btn">Retry</button>
+            </div>
+
+            <div id="dishes-list" class="manage-dishes-list"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>© 2026 Passport — Taste The World</p>
+    </footer>
+
+</body>
+</html>
+                        

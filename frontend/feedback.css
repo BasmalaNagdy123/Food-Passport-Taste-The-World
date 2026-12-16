@@ -1,0 +1,43 @@
+.fb-wrap { width: min(1140px, calc(100% - 48px)); margin: 0 auto; padding: 0 0 110px; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px; align-items: start; }
+
+.fb-form, .fb-list-section { padding: 32px; border-radius: 18px; background: var(--faq-item-bg); box-shadow: 0 18px 40px rgba(0,0,0,.14); color: var(--sf-title); }
+.fb-form { display: flex; flex-direction: column; gap: 18px; }
+.fb-form h2, .fb-list-section h2 { margin: 0; font: 700 26px/1.2 'Playfair Display', Georgia, serif; }
+.fb-list-section h2 { margin-bottom: 18px; }
+
+.fb-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.fb-field { display: flex; flex-direction: column; gap: 7px; }
+.fb-field label { font: 600 13px 'Raleway', sans-serif; color: var(--sf-title); }
+.fb-field input, .fb-field select, .fb-field textarea { width: 100%; padding: 0 16px; border: 1px solid rgba(128,128,128,.4); border-radius: 12px; background: var(--sf-bg); color: var(--sf-title); font: 500 15px 'Raleway', sans-serif; transition: border-color .3s, box-shadow .3s; }
+.fb-field input, .fb-field select { height: 50px; }
+.fb-field textarea { padding: 14px 16px; resize: vertical; min-height: 130px; }
+.fb-field input::placeholder, .fb-field textarea::placeholder { color: var(--sf-text); opacity: .5; }
+.fb-field input:focus, .fb-field select:focus, .fb-field textarea:focus { outline: none; border-color: var(--sf-accent); box-shadow: 0 0 0 3px rgba(255,166,0,.25); }
+.fb-field.invalid input, .fb-field.invalid select, .fb-field.invalid textarea { border-color: #d64545; }
+.fb-hint { font: 400 12px/18px 'Raleway', sans-serif; color: var(--sf-text); opacity: .75; text-align: right; }
+.fb-error { min-height: 0; font: 600 12px/18px 'Raleway', sans-serif; color: #d64545; }
+body.dark-theme .fb-error { color: #ff8b8b; }
+
+.fb-notice { padding: 12px 16px; border-left: 4px solid var(--sf-accent); background: rgba(255,166,0,.14); font: 600 14px/22px 'Raleway', sans-serif; color: var(--sf-title); }
+.fb-notice.success { border-left-color: #2e9e5b; background: rgba(46,158,91,.16); }
+.fb-notice[hidden] { display: none; }
+
+.fb-submit { height: 52px; border: 0; background: var(--btn-bg); color: var(--btn-fg); font: 600 15px 'Raleway', sans-serif; cursor: pointer; transition: opacity .3s; }
+.fb-submit:hover { opacity: .85; }
+.fb-submit:disabled { opacity: .5; cursor: not-allowed; }
+.fb-submit:focus-visible { outline: 3px solid var(--sf-accent); outline-offset: 3px; }
+
+.fb-list { display: flex; flex-direction: column; gap: 14px; max-height: 640px; overflow-y: auto; }
+.fb-item { padding: 16px 18px; border: 1px solid rgba(128,128,128,.3); border-radius: 12px; background: var(--sf-bg); }
+.fb-item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+.fb-item-name { font: 700 15px 'Raleway', sans-serif; color: var(--sf-title); }
+.fb-item-stars { color: var(--sf-accent); letter-spacing: 2px; font-size: 15px; }
+.fb-item-meta { margin-bottom: 8px; font: 500 12px 'Raleway', sans-serif; color: var(--sf-text); opacity: .75; }
+.fb-item-text { margin: 0; font: 400 14px/22px 'Raleway', sans-serif; color: var(--sf-text); overflow-wrap: anywhere; }
+.fb-empty { margin: 0; font: 400 14px/22px 'Raleway', sans-serif; color: var(--sf-text); opacity: .8; }
+
+@media (max-width: 900px) {
+    .fb-wrap { grid-template-columns: minmax(0, 1fr); }
+    .fb-row { grid-template-columns: minmax(0, 1fr); }
+    .fb-form, .fb-list-section { padding: 26px 22px; }
+}

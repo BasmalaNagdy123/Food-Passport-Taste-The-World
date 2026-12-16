@@ -1,0 +1,371 @@
+/* MANAGE DISHES PAGE */
+
+.manage-page {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 45px 0 80px;
+    color: var(--sf-text);
+}
+
+/* Hero */
+
+.manage-hero {
+    text-align: center;
+    padding: 55px 20px;
+    margin-bottom: 45px;
+    background: var(--faq-item-bg);
+    border-radius: 18px;
+}
+
+.manage-subtitle {
+    color: var(--sf-accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.manage-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 5vw, 48px);
+    color: var(--sf-title);
+    margin-bottom: 15px;
+}
+
+.manage-hero > p:last-child {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Section headings */
+
+.manage-section-heading {
+    margin-bottom: 25px;
+}
+
+.manage-section-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--sf-title);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.manage-section-heading p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Form container */
+
+.manage-form-section {
+    background: var(--faq-item-bg);
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 50px;
+}
+
+.manage-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.manage-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.manage-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--sf-title);
+}
+
+.manage-field input,
+.manage-field select,
+.manage-field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #c9c9c9;
+    border-radius: 9px;
+    background: var(--sf-bg);
+    color: var(--sf-text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.manage-field input:focus,
+.manage-field select:focus,
+.manage-field textarea:focus {
+    border-color: var(--sf-accent);
+    box-shadow: 0 0 0 3px rgba(255, 166, 0, 0.15);
+}
+
+.manage-field textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.manage-full-width {
+    grid-column: 1 / -1;
+}
+
+/* Vegetarian checkbox */
+
+.manage-field.manage-checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    align-self: end;
+    padding-bottom: 13px;
+}
+
+.manage-checkbox input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--sf-accent);
+    cursor: pointer;
+}
+
+.manage-checkbox label {
+    cursor: pointer;
+}
+
+/* Form buttons */
+
+.manage-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.manage-form-actions button,
+.manage-state button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: var(--sf-accent);
+    color: #1d1d1d;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.manage-form-actions button:hover,
+.manage-state button:hover {
+    transform: translateY(-2px);
+}
+
+.manage-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#cancel-edit-btn {
+    background: transparent;
+    border: 1px solid var(--sf-text);
+    color: var(--sf-text);
+}
+
+/* Messages */
+
+.manage-message {
+    padding: 15px 18px;
+    margin-bottom: 25px;
+    border-radius: 9px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.manage-message.success {
+    background: #dff3e4;
+    color: #176b35;
+}
+
+.manage-message.error {
+    background: #f9dddd;
+    color: #a12626;
+}
+
+/* Dishes list */
+
+.manage-list-section {
+    margin-top: 35px;
+}
+
+.manage-dishes-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.manage-dish-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--faq-item-bg);
+    border-radius: 14px;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.manage-dish-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: var(--sf-bg);
+}
+
+.manage-dish-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.manage-dish-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    color: var(--sf-title);
+    margin-bottom: 8px;
+}
+
+.manage-dish-info p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.manage-dish-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 18px;
+}
+
+.manage-dish-meta span {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: var(--sf-bg);
+    font-size: 11px;
+}
+
+.manage-dish-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.manage-dish-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.manage-edit-btn {
+    background: var(--sf-accent);
+    color: #1d1d1d;
+}
+
+.manage-delete-btn {
+    background: #b83232;
+    color: white;
+}
+
+.manage-image-placeholder {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--sf-bg);
+    color: var(--sf-text);
+    opacity: 0.7;
+    font-size: 14px;
+}
+
+/* Loading, empty and error states */
+
+.manage-state {
+    text-align: center;
+    padding: 35px 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    background: var(--faq-item-bg);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.manage-error {
+    color: #b83232;
+}
+
+.manage-state button {
+    display: block;
+    margin: 15px auto 0;
+}
+
+/* Footer */
+
+.site-footer {
+    text-align: center;
+}
+
+/* Dark mode */
+
+body.dark-theme .manage-field input,
+body.dark-theme .manage-field select,
+body.dark-theme .manage-field textarea {
+    border-color: #555966;
+}
+
+body.dark-theme .manage-message.success {
+    background: #203d2c;
+    color: #a9e7bd;
+}
+
+body.dark-theme .manage-message.error {
+    background: #482727;
+    color: #ffc0c0;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .manage-page {
+        padding-top: 25px;
+    }
+
+    .manage-hero {
+        padding: 40px 15px;
+    }
+
+    .manage-form-section {
+        padding: 22px 17px;
+    }
+
+    .manage-form-grid,
+    .manage-dishes-list {
+        grid-template-columns: 1fr;
+    }
+
+    .manage-full-width {
+        grid-column: auto;
+    }
+
+    .manage-form-actions {
+        flex-direction: column;
+    }
+
+    .manage-form-actions button {
+        width: 100%;
+    }
+}

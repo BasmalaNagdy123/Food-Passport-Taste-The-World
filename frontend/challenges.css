@@ -1,0 +1,237 @@
+
+/* Challenges & Achievements */
+
+#challenges-root {
+    width: min(1140px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 20px 0 110px;
+}
+
+/* Overview Statistics */
+
+.ch-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.ch-stat {
+    padding: 25px;
+    background: var(--faq-item-bg);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.ch-stat img {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 12px;
+}
+
+.ch-stat h3 {
+    margin: 0;
+    font: 700 32px 'Playfair Display', Georgia, serif;
+    color: var(--sf-accent);
+}
+
+.ch-stat p {
+    margin: 8px 0 0;
+    font: 600 13px 'Raleway', sans-serif;
+    color: var(--sf-text);
+}
+
+/* Section Titles */
+
+.ch-section {
+    margin-bottom: 50px;
+}
+
+.ch-section-title {
+    margin: 0 0 22px;
+    font: 700 28px/1.3 'Playfair Display', Georgia, serif;
+    color: var(--sf-title);
+}
+
+/* Challenges Grid */
+
+.ch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ch-card {
+    padding: 25px;
+    background: var(--faq-item-bg);
+    border-radius: 14px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.ch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.ch-card-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.ch-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: rgba(255,166,0,.13);
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.ch-icon img {
+    width: 29px;
+    height: 29px;
+}
+
+.ch-card h3 {
+    margin: 0;
+    font: 700 19px 'Playfair Display', Georgia, serif;
+    color: var(--sf-title);
+}
+
+.ch-card p {
+    margin: 9px 0;
+    font: 400 13px/1.7 'Raleway', sans-serif;
+    color: var(--sf-text);
+}
+
+.ch-progress-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    font: 600 12px 'Raleway', sans-serif;
+    color: var(--sf-text);
+}
+
+.ch-progress-bar {
+    height: 9px;
+    margin-top: 10px;
+    background: rgba(128,128,128,.25);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.ch-progress-fill {
+    height: 100%;
+    width: 0;
+    background: var(--sf-accent);
+    border-radius: 10px;
+    transition: width .7s ease;
+}
+
+.ch-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(255,166,0,.15);
+    color: var(--sf-accent);
+    font: 700 11px 'Raleway', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Achievements */
+
+.ch-achievements {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ch-achievement {
+    padding: 25px 15px;
+    background: var(--faq-item-bg);
+    border-radius: 14px;
+    text-align: center;
+    transition: transform .3s ease;
+}
+
+.ch-achievement:hover {
+    transform: translateY(-5px);
+}
+
+.ch-achievement img {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 12px;
+}
+
+.ch-achievement h3 {
+    margin: 0 0 8px;
+    font: 700 17px 'Playfair Display', Georgia, serif;
+    color: var(--sf-title);
+}
+
+.ch-achievement p {
+    margin: 0;
+    font: 400 12px/1.6 'Raleway', sans-serif;
+    color: var(--sf-text);
+}
+
+.ch-achievement.locked {
+    opacity: .5;
+}
+
+.ch-achievement.unlocked {
+    border: 1px solid var(--sf-accent);
+}
+
+.ch-achievement-badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: rgba(255,166,0,.15);
+    color: var(--sf-accent);
+    font: 700 10px 'Raleway', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Empty State */
+
+.ch-empty {
+    padding: 30px;
+    background: var(--faq-item-bg);
+    border-radius: 14px;
+    text-align: center;
+    color: var(--sf-text);
+    font: 400 14px/1.7 'Raleway', sans-serif;
+}
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+    .ch-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .ch-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ch-achievements {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .ch-achievements {
+        grid-template-columns: 1fr;
+    }
+
+    .ch-card {
+        padding: 18px;
+    }
+}

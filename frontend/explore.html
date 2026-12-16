@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Food - Passport</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display+SC&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sections.css">
+    <link rel="stylesheet" href="explore.css">
+    <link rel="stylesheet" href="search-filter.css">
+
+    <script src="script.js" defer></script>
+    <script src="accounts.js" defer></script>
+    <script src="explore.js" defer></script>
+    <script src="search-filter.js" defer></script>
+</head>
+<body>
+
+    <header class="ex-header">
+        <a href="index.html" class="logo ex-logo">PASSPORT<span>.</span></a>
+        <nav class="ex-nav">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active">Cuisines</a>
+            <a href="challenges.html">Challenges</a>
+            <a href="passport.html">My Passport</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="index.html#about">About Us</a>
+        </nav>
+        <div class="ex-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+                <span id="theme-icon" aria-hidden="true">☾</span>
+            </button>
+            <a href="login.html" class="ex-login">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="ex-hero">
+            <span class="services-eyebrow">Explore Food</span>
+            <h1 id="ex-title">All Dishes</h1>
+            <p id="ex-sub">Pick a dish, learn its story, and collect its stamp for your passport.</p>
+        </section>
+
+        <!-- Search & Filter -->
+        <section class="ex-tools" id="search-filter" role="search" aria-label="Search and filter dishes">
+            <div class="sf-search">
+                <svg class="sf-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                <input type="search" id="sf-input" class="sf-input" placeholder="Search for a dish by name..." autocomplete="off" aria-label="Search dishes by name">
+                <button type="button" id="sf-clear" class="sf-clear" aria-label="Clear search" hidden>&times;</button>
+            </div>
+            <div class="sf-filters">
+                <label class="sf-field">
+                    <span>Country</span>
+                    <select id="sf-country"><option value="">All countries</option></select>
+                </label>
+                <label class="sf-field">
+                    <span>Cuisine</span>
+                    <select id="sf-cuisine"><option value="">All cuisines</option></select>
+                </label>
+                <!-- The next filters appear only when the database has values for them -->
+                <label class="sf-field" id="sf-category-field" hidden>
+                    <span>Category</span>
+                    <select id="sf-category"><option value="">All categories</option></select>
+                </label>
+                <label class="sf-field" id="sf-spiceLevel-field" hidden>
+                    <span>Spice level</span>
+                    <select id="sf-spiceLevel"><option value="">Any spice level</option></select>
+                </label>
+                <label class="sf-field" id="sf-difficulty-field" hidden>
+                    <span>Difficulty</span>
+                    <select id="sf-difficulty"><option value="">Any difficulty</option></select>
+                </label>
+                <label class="sf-field" id="sf-vegetarian-field" hidden>
+                    <span>Diet</span>
+                    <select id="sf-vegetarian">
+                        <option value="">All dishes</option>
+                        <option value="true">Vegetarian</option>
+                        <option value="false">Non-vegetarian</option>
+                    </select>
+                </label>
+                <button type="button" id="sf-reset" class="sf-reset" hidden>Reset filters</button>
+            </div>
+        </section>
+
+        <section class="ex-results">
+            <div class="ex-bar">
+                <span id="ex-count" role="status" aria-live="polite"></span>
+                <a href="explore.html" id="ex-all" hidden>View all dishes</a>
+            </div>
+            <div class="dish-grid" id="dishes-grid" aria-live="polite" aria-busy="true"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="ft-main">
+        <a class="ft-logo" href="index.html">PASSPORT<span>.</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+        </ul>
+        <ul>
+            <li><a href="passport.html">My Passport</a></li>
+            <li><a href="challenges.html">Challenges</a></li>
+            <li><a href="#">Privacy policy</a></li>
+        </ul>
+        <ul>
+            <li class="ft-h">Contact Info</li>
+            <li>+20 100 555 0123</li>
+            <li>Alexandria, Egypt</li>
+        </ul>
+        <ul>
+            <li>hello@passport-food.com</li>
+            <li>support@passport-food.com</li>
+            <li>team@passport-food.com</li>
+        </ul>
+    </div>
+    <div class="ft-bar">
+        <div class="ft-bar-in">
+            <p>© 2026 Passport – Taste The World. All Rights Reserved.</p>
+            <div class="ft-social">
+                <a href="#" aria-label="LinkedIn">in</a>
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+                <a href="#" aria-label="Facebook">f</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

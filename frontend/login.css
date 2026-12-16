@@ -1,0 +1,59 @@
+
+.auth-main { width: min(1140px, calc(100% - 48px)); margin: 0 auto; padding: 64px 0 110px; }
+.auth-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: 620px; border-radius: 18px; overflow: hidden; background: var(--faq-item-bg); box-shadow: 0 18px 40px rgba(0,0,0,.14); }
+
+.auth-side { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding: 44px 40px; color: #fff;
+    background: linear-gradient(rgba(20,22,30,.55), rgba(20,22,30,.82)), url("images/World-Flavor-Journey.jpeg") center / cover no-repeat; }
+.auth-side .services-eyebrow { color: var(--sf-accent); }
+.auth-side h1 { margin: 0; font: 700 36px/1.2 'Playfair Display', Georgia, serif; }
+.auth-side p { margin: 0; font: 400 15px/26px 'Raleway', sans-serif; color: #ECECEC; }
+.auth-perks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; font: 500 14px 'Raleway', sans-serif; }
+.auth-perks li { display: flex; gap: 10px; align-items: baseline; }
+.auth-perks li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--sf-accent); transform: translateY(-1px); }
+
+.auth-panel { padding: 40px 48px 44px; display: flex; flex-direction: column; justify-content: center; color: var(--sf-title); }
+.auth-tabs { display: inline-flex; align-self: flex-start; margin-bottom: 26px; border: 1px solid rgba(128,128,128,.4); border-radius: 28px; padding: 4px; }
+.auth-tab { padding: 10px 26px; border: 0; border-radius: 22px; background: transparent; color: var(--sf-title); font: 600 14px 'Raleway', sans-serif; cursor: pointer; transition: background .3s, color .3s; }
+.auth-tab.active { background: var(--btn-bg); color: var(--btn-fg); }
+.auth-tab:focus-visible, .auth-submit:focus-visible, .auth-eye:focus-visible, .auth-link:focus-visible { outline: 3px solid var(--sf-accent); outline-offset: 3px; }
+
+.auth-notice { margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--sf-accent); background: rgba(255,166,0,.14); font: 600 14px/22px 'Raleway', sans-serif; color: var(--sf-title); }
+.auth-notice.success { border-left-color: #2e9e5b; background: rgba(46,158,91,.16); }
+.auth-notice[hidden] { display: none; }
+
+.auth-form[hidden] { display: none; }
+.auth-form { display: flex; flex-direction: column; gap: 18px; }
+.auth-form h2 { margin: 0; font: 700 28px/1.2 'Playfair Display', Georgia, serif; }
+.auth-sub { margin: -10px 0 4px; font: 400 14px/22px 'Raleway', sans-serif; color: var(--sf-text); opacity: .85; }
+
+.auth-field { display: flex; flex-direction: column; gap: 7px; }
+.auth-field label { font: 600 13px 'Raleway', sans-serif; color: var(--sf-title); }
+.auth-field input { width: 100%; height: 50px; padding: 0 16px; border: 1px solid rgba(128,128,128,.4); border-radius: 12px; background: var(--sf-bg); color: var(--sf-title); font: 500 15px 'Raleway', sans-serif; transition: border-color .3s, box-shadow .3s; }
+.auth-field input::placeholder { color: var(--sf-text); opacity: .5; }
+.auth-field input:focus { outline: none; border-color: var(--sf-accent); box-shadow: 0 0 0 3px rgba(255,166,0,.25); }
+.auth-field.invalid input { border-color: #d64545; }
+.auth-field.invalid input:focus { box-shadow: 0 0 0 3px rgba(214,69,69,.25); }
+.auth-hint { font: 400 12px/18px 'Raleway', sans-serif; color: var(--sf-text); opacity: .75; }
+.auth-error { min-height: 0; font: 600 12px/18px 'Raleway', sans-serif; color: #d64545; }
+body.dark-theme .auth-error { color: #ff8b8b; }
+
+.auth-pass { position: relative; }
+.auth-pass input { padding-right: 76px; }
+.auth-eye { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); padding: 7px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--sf-accent); font: 700 13px 'Raleway', sans-serif; cursor: pointer; }
+.auth-eye:hover { background: rgba(128,128,128,.2); }
+
+.auth-submit { height: 52px; margin-top: 6px; border: 0; background: var(--btn-bg); color: var(--btn-fg); font: 600 15px 'Raleway', sans-serif; cursor: pointer; transition: opacity .3s; }
+.auth-submit:hover { opacity: .85; }
+.auth-switch { margin: 0; text-align: center; font: 400 14px 'Raleway', sans-serif; color: var(--sf-text); }
+.auth-link { padding: 0; border: 0; background: none; color: var(--sf-accent); font: 700 14px 'Raleway', sans-serif; cursor: pointer; text-decoration: underline; }
+
+@media (max-width: 860px) {
+    .auth-card { grid-template-columns: minmax(0, 1fr); }
+    .auth-side { min-height: 280px; padding: 32px 28px; }
+    .auth-side h1 { font-size: 30px; }
+    .auth-panel { padding: 32px 26px 36px; }
+}
+@media (max-width: 420px) { .auth-main { padding: 36px 0 70px; } .auth-tab { padding: 10px 18px; } }
+
+.auth-tab:not(.active) { background: transparent; }
+.auth-tab:not(.active):hover { background: rgba(128,128,128,.18); }
